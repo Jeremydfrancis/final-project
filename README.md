@@ -25,6 +25,7 @@ WV Vet Connect is a resource hub for veterans and their families in West Virgini
 - CSS3 (custom properties, nesting, clamp)
 - Bootstrap 5.3.3 (CDN)
 - Fuse.js 7.0.0 (CDN) for the home page search, code in js/search.js
+- Geolocation API to find the nearest VA clinic from a set of data
 - Font Awesome 6.5.1 and Google Fonts (Oswald, Nunito Sans)
 - GitHub Pages
 
