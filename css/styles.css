@@ -514,7 +514,7 @@ a[href^="tel:"] {
 
 /* #region 404 */
 .error-page {
-  min-height: 60vh;
+  min-height: 60dvh;
 
   & .code {
     font-family: var(--ff-headings);
