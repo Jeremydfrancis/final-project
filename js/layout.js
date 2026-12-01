@@ -40,7 +40,7 @@ const header = `
 `;
 
 const footer = `
-  <footer class="site-footer pt-5 pb-4">
+  <footer class="site-footer pt-5">
     <div class="container">
       <div class="row g-4">
         <div class="col-12 col-md-5">
