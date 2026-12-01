@@ -25,6 +25,7 @@
 /* #region Base */
 html {
   scroll-padding-top: 6rem;
+  background-color: var(--navy-dark);
 }
 
 body {
